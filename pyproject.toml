@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "silence-cutter"
+version = "0.1.0"
+description = "Auto-cut silence and pauses from talking-head videos (jump-cut style) using FFmpeg silencedetect"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Mubasher Khan" }]
+keywords = ["ffmpeg", "silence", "jump-cut", "video-editing", "shorts", "reels", "tiktok", "creator-tools"]
+dependencies = []
+
+[project.scripts]
+silence-cutter = "silence_cutter.cli:main"
+
+[tool.setuptools]
+packages = ["silence_cutter"]
